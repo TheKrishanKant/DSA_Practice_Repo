@@ -64,6 +64,7 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 | ------- |
 | [0728-self-dividing-numbers](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0728-self-dividing-numbers) |
 | [2413-smallest-even-multiple](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/2413-smallest-even-multiple) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Prefix Sum
 |  |
 | ------- |
