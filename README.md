@@ -63,8 +63,13 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 |  |
 | ------- |
 | [0728-self-dividing-numbers](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0728-self-dividing-numbers) |
+| [2413-smallest-even-multiple](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/2413-smallest-even-multiple) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0238-product-of-array-except-self) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
