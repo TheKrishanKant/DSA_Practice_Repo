@@ -49,6 +49,7 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0001-two-sum) |
+| [0238-product-of-array-except-self](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0238-product-of-array-except-self) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Greedy
 |  |
@@ -62,4 +63,8 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 |  |
 | ------- |
 | [0728-self-dividing-numbers](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0728-self-dividing-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
