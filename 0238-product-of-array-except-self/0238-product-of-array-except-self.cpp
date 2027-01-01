@@ -11,8 +11,9 @@ public:
         }
 
         for(int i = (size-2);i>=0 ;i--){
-            ans[i] = ans[i]* nums[i+1] * suff;
             suff *= nums[i+1];
+            ans[i] *= suff;
+            
         }
         return ans;
     }
