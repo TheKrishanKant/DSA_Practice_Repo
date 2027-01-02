@@ -15,6 +15,7 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0557-reverse-words-in-a-string-iii) |
 ## String
 |  |
@@ -49,6 +50,7 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0238-product-of-array-except-self](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0238-product-of-array-except-self) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Greedy
