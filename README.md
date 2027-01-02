@@ -53,6 +53,7 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0238-product-of-array-except-self](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0238-product-of-array-except-self) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1480-running-sum-of-1d-array](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/1480-running-sum-of-1d-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Greedy
 |  |
@@ -72,6 +73,7 @@ This repository is linked with **LeetHub v2** and contains all my **DSA solution
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/TheKrishanKant/DSA_Practice_Repo/tree/master/1480-running-sum-of-1d-array) |
 ## Number Theory
 |  |
 | ------- |
